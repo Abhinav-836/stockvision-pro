@@ -1,5 +1,7 @@
 # StockVision Pro 📈
 
+**Live:** https://stockvision-pro-sigma.vercel.app
+
 [![CI](https://github.com/Abhinav-836/stockvision-pro/actions/workflows/ci.yml/badge.svg)](https://github.com/Abhinav-836/stockvision-pro/actions/workflows/ci.yml)
 
 ### AI-Powered Stock Analysis for US and Indian Markets
